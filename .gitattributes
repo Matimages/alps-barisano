@@ -1,0 +1,2 @@
+# Los scripts deben tener fin de línea LF para correr en bash (también si se clonan desde Windows)
+*.sh text eol=lf

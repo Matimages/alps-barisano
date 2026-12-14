@@ -1,0 +1,9 @@
+# Nunca se versionan datos de sujetos ni salidas
+*.nii
+*.nii.gz
+*.dcm
+*.bval
+*.bvec
+salidas/
+alps_salidas*/
+scratch/

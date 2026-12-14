@@ -1,0 +1,3 @@
+[submodule "vendor/alps"]
+	path = vendor/alps
+	url = https://github.com/gbarisano/alps.git
